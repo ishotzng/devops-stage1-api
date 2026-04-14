@@ -1,12 +1,12 @@
 # DevOps Stage 1 API 🚀
 
-## 📌 Overview
+##  Overview
 
 This project is a simple REST API built using Node.js and Express.js and deployed on an AWS EC2 instance. It is part of a DevOps Stage 1 task demonstrating API development, deployment, and reverse proxy configuration using Nginx and process management using PM2.
 
 ---
 
-## 🌍 Live Deployment
+##  Live Deployment
 
 Base URL:
 
@@ -16,7 +16,7 @@ http://54.186.74.187/
 
 ---
 
-## 📡 API Endpoints
+##  API Endpoints
 
 ### 1. `GET /`
 
@@ -55,7 +55,7 @@ Returns personal information of the developer.
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 - Node.js
 - Express.js
@@ -66,7 +66,7 @@ Returns personal information of the developer.
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 Client Request → Nginx (Port 80) → Node.js App (Port 3000)
@@ -74,7 +74,7 @@ Client Request → Nginx (Port 80) → Node.js App (Port 3000)
 
 ---
 
-## 🚀 Deployment Steps Summary
+##  Deployment Steps Summary
 
 1. Provision AWS EC2 instance
 2. Install Node.js and dependencies
@@ -85,7 +85,7 @@ Client Request → Nginx (Port 80) → Node.js App (Port 3000)
 
 ---
 
-## 📦 How to Run Locally
+##  How to Run Locally
 
 ```bash
 git clone https://github.com/ishotzng/devops-stage1-api.git
@@ -96,11 +96,7 @@ node index.js
 
 ---
 
-## 👨‍💻 Author
 
-- **Name:** Kelv Hanson
-- **Email:** kelvhanson@gmail.com
-- **GitHub:** https://github.com/ishotzng
 
 ---
 
